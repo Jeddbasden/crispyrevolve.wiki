@@ -9,7 +9,9 @@ as a logged in user I want to take polls on videos so I can see who agrees/disag
 as a logged in user I want to add polls on videos so I can see who agrees/disagrees with me 
 
 ## Quiz
-as a logged in user I want to add/take quizzes on videos so I can test others
+as a logged in user I want to add quizzes on videos so I can test others
+as a logged in user I want to take quizzes on videos so I can test my knowledge on an anime
 
 ## Comments
-as a logged in user I want to be able to add/read comments of videos so I can see what others think
+as a logged in user I want to be able to read comments of videos so I can see what others think
+as a logged in user I want to be able to add comments of videos so I can let others know what I think
