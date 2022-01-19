@@ -1,8 +1,12 @@
 ## Videos
-as a user I would want to add and/or watch clips of anime so I can do well on the quizzes or polls
+as a logged in user I would want to add clips of anime so I can share videos I like
+as a user I would want to watch clips of anime so I can do well on the quizzes or polls
+as a logged in user I would Want to delete clips of anime that I posted on accident
+as a logged in user I would want to update clips I sent it I had an error on creation
 
 ## Polls
-as a logged in user I want to add/take polls on videos so I can see who agrees/disagrees with me 
+as a logged in user I want to take polls on videos so I can see who agrees/disagrees with me 
+as a logged in user I want to add polls on videos so I can see who agrees/disagrees with me 
 
 ## Quiz
 as a logged in user I want to add/take quizzes on videos so I can test others
