@@ -14,8 +14,9 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key | 
-| title | string | not null |
-| videoUrl | string | not null |
+| title | string(50) | not null |
+| videoUrl | string(250) | not null |
+| description | string(500) |  |
 | imgUrl | string | nullable | 
 
 ## Likes Table
@@ -33,11 +34,11 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | videoId | integer | not null, foreign key |
-| question | string | not null |
-| choiceOne | string | not null |
-| choiceTwo | string | not null |
-| choiceThree | string | nullable |
-| choiceFour  | string | nullable |
+| question | string(255) | not null |
+| choiceOne | string(255) | not null |
+| choiceTwo | string(255) | not null |
+| choiceThree | string(255) | nullable |
+| choiceFour  | string(255) | nullable |
 | totalVoted | integer | not null |
 
 ## AnswerChoices Table
@@ -47,7 +48,7 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | pollId | integer | not null, foreign key |
-| answerChoice | string | not null |
+| answerChoice(255) | string | not null |
 
 ## Quiz Table
 
@@ -56,14 +57,14 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | videoId | integer | not null, foreign key |
-| questionOne | string | not null |
-| answerOne | string | not null |
-| questionTwo | string | not null |
-| answerTwo | string | not null |
-| questionThree | string | not null |
-| answerThree | string | not null |
-| questionFour | string | nullable |
-| answerFour | string | not null |
+| questionOne(255) | string | not null |
+| answerOne(255) | string | not null |
+| questionTwo(255) | string | not null |
+| answerTwo(255) | string | not null |
+| questionThree(255) | string | not null |
+| answerThree(255) | string | not null |
+| questionFour(255) | string | nullable |
+| answerFour(255) | string | not null |
 
 ## AnswerChoices Table
 
@@ -81,5 +82,5 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | videoId | integer | not null, foreign key |
-| comment | string | not null |
+| comment | string(255) | not null |
 
