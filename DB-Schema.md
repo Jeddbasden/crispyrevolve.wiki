@@ -5,7 +5,8 @@
 |id | integer | not null, primary key|
 |username | string | not null, unique |
 |email | string | not null, unique |
-| profileImg | string |
+| profileImg | string | nullable|
+| backgroundimg | string | nullable |
 | hashedPassword | string | not null| 
 
 ## Videos Table
@@ -16,7 +17,7 @@
 | userId | integer | not null, foreign key | 
 | title | string(50) | not null |
 | videoUrl | string(250) | not null |
-| description | string(500) |  |
+| description | string(500) | nullable|
 | imgUrl | string | nullable | 
 
 ## Likes Table
