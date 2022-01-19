@@ -42,7 +42,7 @@
 | choiceFour  | string(255) | nullable |
 | totalVoted | integer | not null |
 
-## AnswerChoices Table
+## AnsweredPolls Table
 
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
@@ -67,7 +67,7 @@
 | questionFour(255) | string | nullable |
 | answerFour(255) | string | not null |
 
-## AnswerQuizzes Table
+## AnsweredQuizzes Table
 
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
