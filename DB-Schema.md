@@ -67,7 +67,7 @@
 | questionFour(255) | string | nullable |
 | answerFour(255) | string | not null |
 
-## AnswerChoices Table
+## AnswerQuizzes Table
 
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
