@@ -16,6 +16,7 @@
 | userId | integer | not null, foreign key | 
 | title | string | not null |
 | videoUrl | string | not null |
+| imgUrl | string | nullable | 
 
 ## Likes Table
 
