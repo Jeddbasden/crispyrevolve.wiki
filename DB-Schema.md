@@ -49,7 +49,7 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
 | pollId | integer | not null, foreign key |
-| answerChoice(255) | string | not null |
+| selection | string(255) | not null |
 
 ## Quiz Table
 
